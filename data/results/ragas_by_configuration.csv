@@ -1,0 +1,4 @@
+configuration,faithfulness,answer_relevancy,wrongly_refused,unanswerable_handled
+Plain prompt,0.64,0.86,1 of 26,3 of 4
+Grounded prompt + citations,0.85,0.8,1 of 26,4 of 4
+"+ ""I don't know"" threshold + groundedness check",0.92,0.81,11 of 26,4 of 4

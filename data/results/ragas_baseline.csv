@@ -1,0 +1,31 @@
+question,refused,faithfulness,response_relevancy
+What is the BW-400's drum capacity?,False,1.0,0.58
+How do I clean the BW-400 drain filter?,False,0.81,0.83
+What is the maximum spin speed of the BW-500?,False,1.0,0.68
+How often should I clean the BD-300 condenser filter?,False,1.0,0.86
+How long does the Quick 30 programme take on the BW-400?,False,1.0,0.68
+How do I look after the door seal on the BW-500?,True,,
+What do I do if my appliance arrives damaged?,False,1.0,0.97
+How much is CarePlus for five years on a washer?,False,1.0,0.99
+What does error BW-E14 mean on the BW-400?,True,,
+My BW-400 shows BW-E41. What should I do?,False,0.86,0.82
+What does BD-E14 mean?,False,1.0,0.96
+What is error BW-E70 on the BW-500?,True,,
+What is part P-4021?,True,,
+Which units does SB-115 affect?,True,,
+"my BW-400 won't empty, the water just sits there",True,,
+the towels come out of the dryer still wet,True,,
+my BW-400 jumps around the floor when it spins,True,,
+there's a puddle under the front of my BW-500 after washing,False,1.0,0.62
+will you fix it for free if it breaks after a year?,True,,
+How long is the warranty on the motor?,True,,
+How long is the heat pump compressor covered?,True,,
+Do I have to register my appliance to get the warranty?,False,0.2,0.89
+Can I pass the warranty on if I sell my washer?,False,1.0,0.82
+Is there a known fault with the BW-500 door seal?,False,1.0,0.78
+Has a capacitor been recalled?,False,1.0,0.8
+Why does a BW-400 show E21 when it drains fine?,False,1.0,0.82
+Can I use the BW-400 on a boat?,True,,
+What is the energy rating of the BF-600 fridge?,True,,
+Does Brightwell sell microwaves?,True,,
+Can I pay for CarePlus in monthly instalments?,True,,

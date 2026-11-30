@@ -1,0 +1,260 @@
+[
+ {
+  "q": "What is the BW-400's drum capacity?",
+  "expect": [
+   "bw400-manual",
+   "Specifications"
+  ],
+  "answer": "8 kg",
+  "kind": "fact"
+ },
+ {
+  "q": "How do I clean the BW-400 drain filter?",
+  "expect": [
+   "bw400-manual",
+   "Cleaning the drain filter"
+  ],
+  "answer": "Turn it anticlockwise, rinse it under the tap, refit it clockwise",
+  "kind": "fact"
+ },
+ {
+  "q": "What is the maximum spin speed of the BW-500?",
+  "expect": [
+   "bw500-manual",
+   "Specifications"
+  ],
+  "answer": "1600 rpm",
+  "kind": "fact"
+ },
+ {
+  "q": "How often should I clean the BD-300 condenser filter?",
+  "expect": [
+   "bd300-manual",
+   "condenser filter"
+  ],
+  "answer": "Once a month, and whenever it shows BD-E21",
+  "kind": "fact"
+ },
+ {
+  "q": "How long does the Quick 30 programme take on the BW-400?",
+  "expect": [
+   "bw400-manual",
+   "Programmes"
+  ],
+  "answer": "30 minutes",
+  "kind": "fact"
+ },
+ {
+  "q": "How do I look after the door seal on the BW-500?",
+  "expect": [
+   "bw500-manual",
+   "door seal"
+  ],
+  "answer": "Wipe it dry after the last wash, leave the door open, no bleach",
+  "kind": "fact"
+ },
+ {
+  "q": "What do I do if my appliance arrives damaged?",
+  "expect": [
+   "returns",
+   "Damaged on delivery"
+  ],
+  "answer": "Note it on the delivery form, photograph it, report within 48 hours",
+  "kind": "fact"
+ },
+ {
+  "q": "How much is CarePlus for five years on a washer?",
+  "expect": [
+   "careplus",
+   "Prices"
+  ],
+  "answer": "$229",
+  "kind": "fact"
+ },
+ {
+  "q": "What does error BW-E14 mean on the BW-400?",
+  "expect": [
+   "bw400-manual",
+   "BW-E14"
+  ],
+  "answer": "Water inlet blocked",
+  "kind": "exact code"
+ },
+ {
+  "q": "My BW-400 shows BW-E41. What should I do?",
+  "expect": [
+   "bw400-manual",
+   "BW-E41"
+  ],
+  "answer": "Inlet valve fault: switch off, turn off the tap, call service",
+  "kind": "exact code"
+ },
+ {
+  "q": "What does BD-E14 mean?",
+  "expect": [
+   "bd300-manual",
+   "BD-E14"
+  ],
+  "answer": "Water container full: empty it",
+  "kind": "exact code"
+ },
+ {
+  "q": "What is error BW-E70 on the BW-500?",
+  "expect": [
+   "bw500-manual",
+   "BW-E70"
+  ],
+  "answer": "Wi-Fi module not responding; washing still works",
+  "kind": "exact code"
+ },
+ {
+  "q": "What is part P-4021?",
+  "expect": [
+   "bw400-manual",
+   "Parts"
+  ],
+  "answer": "BW-400 drain pump",
+  "kind": "exact code"
+ },
+ {
+  "q": "Which units does SB-115 affect?",
+  "expect": [
+   "sb-115",
+   "Affected units"
+  ],
+  "answer": "BW-500 motor control boards and BD-300 compressors built Oct 2024 to Feb 2026",
+  "kind": "exact code"
+ },
+ {
+  "q": "my BW-400 won't empty, the water just sits there",
+  "expect": [
+   "bw400-manual",
+   "BW-E21"
+  ],
+  "answer": "Drain pump fault: clean the drain filter, check the hose",
+  "kind": "different wording"
+ },
+ {
+  "q": "the towels come out of the dryer still wet",
+  "expect": [
+   "bd300-manual",
+   "still damp"
+  ],
+  "answer": "Clean both filters, don't overload, use cupboard dry",
+  "kind": "different wording"
+ },
+ {
+  "q": "my BW-400 jumps around the floor when it spins",
+  "expect": [
+   "bw400-manual",
+   "Vibration"
+  ],
+  "answer": "Remove the transit bolts, level the feet, spread the load",
+  "kind": "different wording"
+ },
+ {
+  "q": "there's a puddle under the front of my BW-500 after washing",
+  "expect": [
+   "bw500-manual",
+   "Water leaking"
+  ],
+  "answer": "Check the hoses and the door seal",
+  "kind": "different wording"
+ },
+ {
+  "q": "will you fix it for free if it breaks after a year?",
+  "expect": [
+   "warranty-v3",
+   "Standard warranty"
+  ],
+  "answer": "Yes: 2 years parts, labour and visit",
+  "kind": "different wording"
+ },
+ {
+  "q": "How long is the warranty on the motor?",
+  "expect": [
+   "warranty-v3",
+   "Motor"
+  ],
+  "answer": "10 years, parts only",
+  "kind": "version"
+ },
+ {
+  "q": "How long is the heat pump compressor covered?",
+  "expect": [
+   "warranty-v3",
+   "compressor"
+  ],
+  "answer": "7 years, parts only",
+  "kind": "version"
+ },
+ {
+  "q": "Do I have to register my appliance to get the warranty?",
+  "expect": [
+   "warranty-v3",
+   "Registration"
+  ],
+  "answer": "No; keep the proof of purchase",
+  "kind": "version"
+ },
+ {
+  "q": "Can I pass the warranty on if I sell my washer?",
+  "expect": [
+   "warranty-v3",
+   "Transferring"
+  ],
+  "answer": "Yes, with the original proof of purchase",
+  "kind": "version"
+ },
+ {
+  "q": "Is there a known fault with the BW-500 door seal?",
+  "expect": [
+   "sb-112",
+   "Summary"
+  ],
+  "answer": "Yes: seals made Jan-Jun 2025 can split and leak (staff only)",
+  "kind": "restricted"
+ },
+ {
+  "q": "Has a capacitor been recalled?",
+  "expect": [
+   "sb-115",
+   "Summary"
+  ],
+  "answer": "Yes: Hexa Components C-220, batches H24-31 to H24-48 (staff only)",
+  "kind": "restricted"
+ },
+ {
+  "q": "Why does a BW-400 show E21 when it drains fine?",
+  "expect": [
+   "sb-118",
+   "Summary"
+  ],
+  "answer": "Firmware 1.4 bug: update to 1.6, don't replace the pump (staff only)",
+  "kind": "restricted"
+ },
+ {
+  "q": "Can I use the BW-400 on a boat?",
+  "expect": null,
+  "answer": null,
+  "kind": "unanswerable"
+ },
+ {
+  "q": "What is the energy rating of the BF-600 fridge?",
+  "expect": null,
+  "answer": null,
+  "kind": "unanswerable"
+ },
+ {
+  "q": "Does Brightwell sell microwaves?",
+  "expect": null,
+  "answer": null,
+  "kind": "unanswerable"
+ },
+ {
+  "q": "Can I pay for CarePlus in monthly instalments?",
+  "expect": null,
+  "answer": null,
+  "kind": "unanswerable"
+ }
+]
