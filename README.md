@@ -1,0 +1,26 @@
+# RAG in Production: lab
+
+The lab notebook and sample data for **RAG in Production: An End-to-End Enterprise Solution**, a Gyankosh Academy course.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gyankosh-ca/rag-in-production-lab/blob/main/Lab.ipynb)
+
+## Run it
+
+1. Click **Open in Colab** above. Sign in with a Google account if asked.
+2. Run the two setup cells at the top, in order. The first copies this repository into Colab (the sample documents, the database and the saved results) and installs the pinned packages.
+3. Work down the notebook. Every model step uses saved results, so no API key is needed. To run them live, add `OPENAI_API_KEY` under Colab's **Secrets** (the key icon in the left sidebar) and set `LIVE = True` in the setup cell.
+
+Colab resets the runtime after a while without use. Run the setup cells again when it does.
+
+## What's here
+
+| Path | What it is |
+|---|---|
+| `Lab.ipynb` | The session's code, in order, with each module's reading notes |
+| `data/docs/` | Brightwell Appliances' documents: product manuals (PDF), warranty and returns policies, service bulletins, customer reviews |
+| `data/brightwell.db` | The parts-and-orders database (SQLite) |
+| `data/test_set.json` | Test questions with known answers |
+| `data/results/` | Saved model replies and evaluation scores, so the notebook runs without a key |
+| `requirements.txt` | The package versions the course was tested with |
+
+Brightwell Appliances is fictional. Every document was written for this course.

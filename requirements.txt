@@ -1,0 +1,11 @@
+# The lab notebook's packages, pinned to the versions the course was tested with.
+# Generated from the course's uv.lock. Colab's own torch, numpy and pandas are kept.
+chromadb==1.5.9
+docling==2.155.0
+neo4j==6.4.1
+openai==3.60.0
+pypdf==7.2.0
+ragas==0.4.4
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+sqlglot==30.35.0
