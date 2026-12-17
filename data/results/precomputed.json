@@ -2,24 +2,17 @@
  "rewrite": {
   "it keeps beeping and the water's still in there, BW-400": {
    "queries": [
-    "BW-400 keeps beeping and water won't drain",
-    "BW-400 beeping alarm water still inside",
-    "BW-400 error beep drainage problem",
-    "BW-400 won't drain water beeping",
-    "BW-400 troubleshooting beeping and water retention"
+    "BW-400 continuous beeping alarm troubleshooting",
+    "BW-400 water not draining / drain pump troubleshooting"
    ],
    "model": "BW-400"
   },
   "is my 2023 dryer still covered and who fixes it?": {
    "queries": [
-    "Is my 2023 dryer still under warranty?",
-    "Check warranty status for 2023 dryer",
-    "2023 dryer warranty period and coverage",
-    "Who repairs a 2023 dryer? authorized service/repair options",
-    "How to request service for 2023 dryer",
-    "How to check warranty start date for dryer purchased in 2023"
+    "Warranty coverage and duration for dryer purchased in 2023",
+    "Authorized repair providers and warranty repair process for dryer"
    ],
-   "model": "2023 dryer"
+   "model": null
   }
  },
  "answers": {
@@ -31,7 +24,7 @@
   "short": "BW‑E70 means the Wi‑Fi module is not responding. The washer cannot reach its Wi‑Fi module; washing is unaffected but app control will be unavailable. Recommended steps: switch the washer off at the wall for one minute; if the code persists, remove the washer in the Brightwell app and add it again."
  },
  "grounding": {
-  "The motor is covered for 10 years, including labour.": "{\"claims\":[{\"claim\":\"The motor is covered for 10 years.\",\"supported\":false},{\"claim\":\"The motor coverage includes labour.\",\"supported\":false}],\"grounded\":true}"
+  "The motor is covered for 10 years, including labour.": "{\"claims\":[{\"claim\":\"The motor is covered for 10 years.\",\"supported\":true},{\"claim\":\"The motor coverage includes labour.\",\"supported\":false}]}"
  },
  "route": {
   "How do I clean the BW-400 filter?": "documents",
@@ -44,5 +37,29 @@
   "How many open orders include a door seal?|True": "SELECT COUNT(DISTINCT o.order_id)\nFROM orders o\nJOIN order_lines ol ON ol.order_id = o.order_id\nJOIN parts p ON p.part_id = ol.part_id\nWHERE p.name = 'Door seal'\n  AND o.status IN ('placed','shipped');",
   "How many BW-400 drain pumps were ordered last quarter?|False": "WITH params AS (\n  SELECT date(strftime('%Y','now') || '-' || printf('%02d', (CAST(((CAST(strftime('%m','now') AS INTEGER)-1)/3) AS INTEGER)*3 + 1)) || '-01') AS this_q_start\n)\nSELECT COALESCE(SUM(ol.quantity),0)\nFROM order_lines ol\nJOIN parts p ON ol.part_id = p.part_id\nJOIN products pr ON p.model = pr.model\nJOIN orders o ON ol.order_id = o.order_id\nCROSS JOIN params\nWHERE pr.model = 'BW-400'\n  AND o.order_date >= date(params.this_q_start, '-3 months')\n  AND o.order_date < params.this_q_start;",
   "How many open orders include a door seal?|False": "SELECT COUNT(DISTINCT o.order_id)\nFROM orders o\nJOIN order_lines ol ON o.order_id = ol.order_id\nJOIN parts p ON ol.part_id = p.part_id\nWHERE lower(o.status) = 'open'\n  AND lower(p.name) LIKE '%door seal%';"
+ },
+ "graph": {
+  "products": [
+   "BW-500",
+   "BD-300"
+  ],
+  "open_orders": 6
+ },
+ "correctness": {
+  "What is the BW-400's drum capacity?": "{\"reason\": \"The assistant gave the exact drum capacity stated in the expected answer.\", \"correct\": true}",
+  "How do I clean the BW-400 drain filter?": "{\"reason\": \"The answer includes all expected steps: turn anticlockwise, rinse under the tap, and refit clockwise.\", \"correct\": true}",
+  "What is the maximum spin speed of the BW-500?": "{\"reason\": \"The assistant gave the exact maximum spin speed stated in the expected answer.\", \"correct\": true}",
+  "How often should I clean the BD-300 condenser filter?": "{\"reason\": \"The answer matches the expected cleaning frequency and error-code condition.\", \"correct\": true}",
+  "How long does the Quick 30 programme take on the BW-400?": "{\"reason\": \"It states the programme takes approximately 30 minutes, matching the expected answer.\", \"correct\": true}",
+  "What do I do if my appliance arrives damaged?": "{\"reason\": \"The answer includes all expected steps: note it on the delivery form, photograph it, and report within 48 hours.\", \"correct\": true}",
+  "How much is CarePlus for five years on a washer?": "{\"reason\": \"The assistant matches the expected price exactly.\", \"correct\": true}",
+  "My BW-400 shows BW-E41. What should I do?": "{\"reason\": \"The answer gives the same fault action: switch off, turn off the tap, and call service, with no contradictions.\", \"correct\": true}",
+  "What does BD-E14 mean?": "{\"reason\": \"The answer states the same meaning as the expected answer and adds harmless extra instructions.\", \"correct\": true}",
+  "there's a puddle under the front of my BW-500 after washing": "{\"reason\": \"It includes checking the hoses and the door seal, matching the expected answer.\", \"correct\": true}",
+  "Do I have to register my appliance to get the warranty?": "{\"reason\": \"The answer includes the key point that registration is not required and proof of purchase should be kept, which matches the expected answer.\", \"correct\": true}",
+  "Can I pass the warranty on if I sell my washer?": "{\"reason\": \"The answer matches the expected fact and adds compatible detail.\", \"correct\": true}",
+  "Is there a known fault with the BW-500 door seal?": "{\"reason\": \"The answer states the known fault and the affected production window, matching the expected answer.\", \"correct\": true}",
+  "Has a capacitor been recalled?": "{\"reason\": \"The assistant matches the expected recall details and does not contradict them.\", \"correct\": true}",
+  "Why does a BW-400 show E21 when it drains fine?": "{\"reason\": \"It identifies the firmware 1.4 false E21 issue and says not to replace the pump, but it does not mention updating to firmware 1.6 as required.\", \"correct\": false}"
  }
 }
