@@ -13,6 +13,28 @@ The lab notebook and sample data for **RAG in Production: An End-to-End Enterpri
 
 Colab resets the runtime after a while without use. Run the setup cells again when it does.
 
+## Run it on your own computer
+
+Colab is the easier choice. To run the lab locally instead:
+
+1. Install [Git](https://git-scm.com/downloads) and [uv](https://docs.astral.sh/uv/getting-started/installation/). uv is a free tool that sets up Python and the packages for you.
+2. In a terminal, download the lab and open its folder:
+
+   ```
+   git clone https://github.com/gyankosh-ca/rag-in-production-lab
+   cd rag-in-production-lab
+   ```
+
+3. Open the notebook. The first time, this downloads Python 3.12 and the packages. If the download stops with an error, run the command again.
+
+   ```
+   uv run --python 3.12 --with-requirements requirements.txt --with jupyterlab jupyter lab Lab.ipynb
+   ```
+
+4. **Skip the first setup cell**: it is only for Colab. Run everything after it, in order.
+
+To run the model calls live, set `OPENAI_API_KEY` as an environment variable before step 3, and set `LIVE = True` in the second setup cell.
+
 ## What's here
 
 | Path | What it is |
