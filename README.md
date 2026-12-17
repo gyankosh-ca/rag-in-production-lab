@@ -7,8 +7,9 @@ The lab notebook and sample data for **RAG in Production: An End-to-End Enterpri
 ## Run it
 
 1. Click **Open in Colab** above. Sign in with a Google account if asked.
-2. Run the two setup cells at the top, in order. The first copies this repository into Colab (the sample documents, the database and the saved results) and installs the pinned packages.
-3. Work down the notebook. Every model step uses saved results, so no API key is needed. To run them live, add `OPENAI_API_KEY` under Colab's **Secrets** (the key icon in the left sidebar) and set `LIVE = True` in the setup cell.
+2. To keep your changes, click **Copy to Drive** in the toolbar and work in that copy. Without it, your edits are lost when you close the tab. If you prefer GitHub, use **File → Save a copy in GitHub** and choose a repository of your own.
+3. Run the two setup cells at the top, in order. The first copies this repository into Colab (the sample documents, the database and the saved results) and installs the pinned packages.
+4. Work down the notebook. Every model step uses saved results, so no API key is needed. To run them live, add `OPENAI_API_KEY` under Colab's **Secrets** (the key icon in the left sidebar) and set `LIVE = True` in the setup cell.
 
 Colab resets the runtime after a while without use. Run the setup cells again when it does.
 
